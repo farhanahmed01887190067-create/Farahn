@@ -1,0 +1,6 @@
+{
+  "name": "Farhan Diary",
+  "description": "A serene personal diary and reflection app with AI-powered insights, emotional harmony tracking, interactive mind map, and PIN/biometric app lock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
